@@ -1,0 +1,14 @@
+<app-card
+      [list]="cities()"
+      customClass="bg-light-green"
+      (itemDeleted)="delete($event)"
+      >
+      <img ngProjectAs="image" ngSrc="assets/img/city.png" width="200" height="200" />
+      
+      <button
+        ngProjectAs="add-button"
+        class="rounded-sm border border-blue-500 bg-blue-300 p-2"
+        (click)="addNewItem()">
+        Add
+      </button>
+    </app-card>
