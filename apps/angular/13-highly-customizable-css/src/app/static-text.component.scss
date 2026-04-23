@@ -1,0 +1,18 @@
+text {
+    --text-color: black;
+    --text-font-size: 10px;
+}
+
+:host-context(.error) {
+    text {
+        --text-color: red;
+        --text-font-size: 30px;
+    }
+}
+
+:host-context(.warning) {
+    text {
+        --text-color: orange;
+        --text-font-size: 25px;
+    }
+}
