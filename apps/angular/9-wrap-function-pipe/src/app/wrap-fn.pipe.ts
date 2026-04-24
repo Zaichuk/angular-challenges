@@ -9,7 +9,6 @@ export class WrapFnPipe implements PipeTransform {
     fn: F,
     ...args: Parameters<F>
   ): R {
-    console.log(args);
     return fn(...args);
   }
 }
